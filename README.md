@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Avinash! 👋
 
-<!--
-**Avinash-Gubbala-21/Avinash-Gubbala-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Data Analyst | Transforming Data into Actionable Business Insights
 
-Here are some ideas to get you started:
+I am a recent **Computer Science Graduate (B.Tech)** focused on bridging the gap between raw data and strategic decision-making. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+While my background provides a strong technical foundation, my true passion lies in **analyzing patterns**, **visualizing trends**, and **telling stories with data**. I use code as a tool to uncover insights, not just to build software.
+
+Currently executing a rigorous **60-Day Data Analyst Roadmap** to master the modern data stack.
+
+---
+
+### 🛠️ Technical Toolkit
+
+* **Data Querying:** SQL (Joins, CTEs, Window Functions)
+* **Data Analysis:** Python (Pandas, NumPy), Excel (Pivot Tables, Lookups)
+* **Visualization:** Tableau, Power BI
+* **Concepts:** A/B Testing, Exploratory Data Analysis (EDA), Business Intelligence
+
+---
+
+### 🔭 Current Projects
+
+I am currently building my portfolio with focused projects in:
+* 🛒 **E-Commerce Sales Analysis** (Python & Tableau)
+* 👥 **Customer Segmentation** (Clustering & SQL)
+* 📈 **Financial/HR Analytics** (Power BI)
+
+---
+
+### 📫 Connect With Me
+
+* **LinkedIn:** [www.linkedin.com/in/gubbala-avinash-8a82a1387]
+* **Email:** [gubbalaavinash21@gmail.com]
